@@ -1,2 +1,4 @@
 # DALLOH-Workforce-Platform-WebApp
-A cloud-based workforce productivity platform designed to streamline project management and personnel tracking. Built with ASP.NET MVC and SQL Server, featuring a full CRUD interface, secure user profile management, and visual time-tracking telemetry.
+Live Deployment: https://dalloh.dev.nimbus-solutions.tech/
+
+⚠️ Note: The source code for this project is proprietary to Nimbus Solutions. This repository serves as a technical architecture case study detailing my specific contributions and feature integrations during my Software Development Internship (March 09, 2026 – April 17, 2026).
